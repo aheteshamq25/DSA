@@ -41,8 +41,8 @@ int secondSmallest(vector<int> &arr , int n){
 int main(){
     vector<int> temp;
     temp = {12, 9 , 7 , 8 , 2, 1, 5};
-    secondLargest(temp, 7);
-    secondSmallest(temp , 7);
+    secondLargest(temp, temp.size());
+    secondSmallest(temp , temp.size());
     
     return 0;
 }
