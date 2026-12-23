@@ -1,0 +1,22 @@
+*.exe
+
+# Compiled executables
+*.out
+*.exe
+a.out
+main
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store

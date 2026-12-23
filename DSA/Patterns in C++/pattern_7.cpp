@@ -4,7 +4,7 @@ using namespace std;
 
 class Solution{
     public:
-    int patternStar(int n){
+    void patternStar(int n){
         int spacer = n-1;
 
         for (int i = 0; i < n; i++)
