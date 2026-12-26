@@ -7,7 +7,7 @@ class Solution {
 public:
     vector<int> leaders(vector<int>& nums) {
       vector<int> leadArray;
-      reverse(nums.begin(), nums.end());
+      reverse(nums.begin(), nums.end());  // 2 1 3 5 2 1 
       leadArray.push_back(nums[0]);
       int j =0;
       for(int i=1; i<nums.size();i++){
